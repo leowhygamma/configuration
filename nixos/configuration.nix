@@ -261,6 +261,13 @@
           default_area = "menupanel";
         };
 
+        # Bitwarden
+        "{446900e4-71c2-419f-a6a7-df9c091e268b}" = {
+          install_url = "https://addons.mozilla.org/firefox/downloads/file/5278513/bitwarden_password_manager-2026.11.0.xpi";
+          installation_mode = "normal_installed";
+          default_area = "navbar";
+        };
+
         # Strongest Hoshiyomi's Theme (Hoshimachi Suisei Starry theme)
         "{86923c3b-9df5-45b6-a615-11df81365aaf}" = {
           install_url = "https://addons.mozilla.org/firefox/downloads/file/4586653/hoshimachi_suisei_starry_theme-1.0.xpi";
@@ -268,6 +275,8 @@
         };
       };
     };
+
+    # Adding in additional search engines
   };
 
   environment.etc."firefox/policies/policies.json".target = "librewolf/policies/policies.json";
