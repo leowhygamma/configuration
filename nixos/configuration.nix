@@ -275,8 +275,6 @@
         };
       };
     };
-
-    # Adding in additional search engines
   };
 
   environment.etc."firefox/policies/policies.json".target = "librewolf/policies/policies.json";
