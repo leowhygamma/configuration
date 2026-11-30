@@ -155,6 +155,7 @@
     # Coding/Code editting packages
     pkgs.vscode
     pkgs.jetbrains.idea
+    pkgs.gnumake
 
     # Social/Online packwages
     pkgs.flatpak
