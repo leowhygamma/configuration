@@ -162,6 +162,7 @@
     pkgs.vesktop
     pkgs.steam
     pkgs.prismlauncher
+    pkgs.zoom-us
 
     # File Editor/Viewer packages
     pkgs.libreoffice
@@ -176,11 +177,7 @@
     pkgs.kdePackages.plasma-thunderbolt
     pkgs.gnome-calculator
     pkgs.xdg-utils
-  ];
-
-  # Insecure Packages allowed in system profile
-  nixpkgs.config.permittedInsecurePackages = [
-    "electron-40.10.5"
+    pkgs.electron
   ];
 
   # Enabling additional settings
